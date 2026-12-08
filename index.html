@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Todo App</title>
+  <link rel="stylesheet" href="stlye.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+    <script src="./script.jss"></script>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">✦</div>
+        <span>TaskFlow</span>
+      </div>
+
+      <p class="menu-label">MENU</p>
+      <nav class="filters">
+        <button class="filter active" data-filter="all">▦ <span>All Tasks</span><b id="allCount">0</b></button>
+        <button class="filter" data-filter="active">◷ <span>In Progress</span><b id="activeCount">0</b></button>
+        <button class="filter" data-filter="completed">✓ <span>Completed</span><b id="completedCount">0</b></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="mini-card">
+          <div class="mini-icon">✧</div>
+          <h3>Stay focused!</h3>
+          <p>Small steps every day lead to big results.</p>
+        </div>
+        <p class="copyright">© 2026 TaskFlow</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">YOUR PRODUCTIVITY SPACE</p>
+          <h1>My Tasks <span>✦</span></h1>
+          <p class="subtitle">Make today count. One task at a time.</p>
+        </div>
+        <div class="avatar">U</div>
+      </header>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span>Total Tasks</span>
+          <strong id="totalStat">0</strong>
+          <small>All your tasks</small>
+        </div>
+        <div class="stat-card purple">
+          <span>In Progress</span>
+          <strong id="progressStat">0</strong>
+          <small>Keep going!</small>
+        </div>
+        <div class="stat-card green">
+          <span>Completed</span>
+          <strong id="doneStat">0</strong>
+          <small>Great work!</small>
+        </div>
+      </section>
+
+      <section class="task-section">
+        <div class="section-heading">
+          <div>
+            <h2>Today's Tasks</h2>
+            <p>Organize your day beautifully.</p>
+          </div>
+          <button id="clearCompleted" class="clear-btn">Clear completed</button>
+        </div>
+
+        <form id="todoForm" class="add-box">
+          <span class="plus">＋</span>
+          <input id="todoInput" type="text" placeholder="What do you need to do?" autocomplete="off">
+          <button type="submit">+ Add Task</button>
+        </form>
+
+        <div id="todoList" class="task-list"></div>
+
+        <div id="emptyState" class="empty">
+          <div class="empty-icon">✧</div>
+          <h3>No tasks here!</h3>
+          <p>Add a task above and get things done.</p>
+        </div>
+      </section>
+
+      <footer>Made with <span>♥</span> for a more productive you.</footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
